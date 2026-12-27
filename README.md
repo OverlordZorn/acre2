@@ -2,7 +2,7 @@
 
 Pictures for https://github.com/IDI-Systems/acre2/pull/1467, which makes visible who is speaking which language. The pull request links them by branch and file name: replace a file here and it shows the new version.
 
-- Taken on 2026-12-26 at 1920x1080 in the VR world, with ACRE2 built from `feature/babel-feedback`, CBA and ACE. The `names_*` pictures also have DUI - Squad Radar.
+- Taken on 2026-12-26 at 1920x1080 in the VR world, with ACRE2 built from `feature/babel-feedback`, CBA and ACE. The `names_*` pictures also have DUI - Squad Radar. The two of the style "ACE name tag" are from 2026-12-27.
 - The player knows English and Russian and is speaking English. So Russian is "RU", Pashtu is "?" and English shows nothing.
 - The speakers are AI with scripted speaking events, no real voices.
 
@@ -111,6 +111,14 @@ Plain text
 
 Marker
 ![ACE name tags, marker](names_ace_marker.png)
+
+Style "ACE name tag": next to the sound wave, and for the civilian on the left, who has no name tag, in its place:
+
+![ACE name tag style, sound waves](names_ace_nametag.png)
+
+The same next to rank icons:
+
+![ACE name tag style, rank icons](names_rank_nametag.png)
 
 Subtitles, above the DUI radar
 ![ACE name tags, subtitles](names_ace_subtitles.png)
