@@ -104,7 +104,7 @@ Key held, current language only (setting)
 Key held, from about 60 m up: only the current language
 ![Zeus, zoomed out](babel_zeus_high.png)
 
-Speech bubbles for the two who are talking (setting, off by default)
+Speech bubbles for the two who are talking (default)
 ![Zeus, speech bubbles](babel_zeus_bubbles.png)
 
 Notifications for the same two (setting, off by default)
