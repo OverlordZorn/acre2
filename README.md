@@ -10,13 +10,13 @@ Pictures for https://github.com/IDI-Systems/acre2/pull/1467, which makes visible
 
 ## Default displays
 At the ACE name tags: the names say what they speak. All but "Silent" are talking, and "EN same" speaks the player's language. The two at the edges are civilians, for whom ACE shows no tag. The pictures are cut out of the screen.
-![Language as text next to the sound wave of the ACE name tags](default_nametags.png)
+![Language in a small speech bubble next to the sound wave of the ACE name tags](default_nametags.png)
 
-With the small speech bubble (setting):
-![Language in a small speech bubble next to the sound wave](default_nametags_bubble.png)
+As text only (setting):
+![Language as text next to the sound wave](default_nametags_text.png)
 
-Hint at the bottom right for speakers who are not in sight. It shows the game's own name for the AI. Speaker behind a wall, with the faint text at the name tag:
-![Wall with a faint RU and the hint](default_wall.png)
+Hint at the bottom right for speakers who are not in sight. It shows the game's own name for the AI. Speaker behind a wall, with the faint bubble at the name tag:
+![Wall with a faint speech bubble and the hint](default_wall.png)
 
 Speaker behind the player, a known and an unknown language:
 ![Hint, known language](default_hint_known.png)
