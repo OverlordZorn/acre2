@@ -2,13 +2,32 @@
 
 Pictures for https://github.com/IDI-Systems/acre2/pull/1467, which makes visible who is speaking which language. The pull request links them by branch and file name: replace a file here and it shows the new version.
 
-- Taken on 2026-12-26 at 1920x1080 in the VR world, with ACRE2 built from `feature/babel-feedback`, CBA and ACE. The `names_*` pictures also have DUI - Squad Radar. The two of the style "ACE name tag" are from 2026-12-27.
+- Taken on 2026-12-26 at 1920x1080 in the VR world, with ACRE2 built from `feature/babel-feedback`, CBA and ACE. The `names_*` pictures also have DUI - Squad Radar. The two of the style "ACE name tag" are from 2026-12-27, the ones of the default displays from 2026-12-29.
 - The player knows English and Russian and is speaking English. So Russian is "RU", Pashtu is "?" and English shows nothing.
 - The speakers are AI with scripted speaking events, no real voices.
 
-**Contents:** [Same scene in every style](#the-same-scene-in-every-style) · [Speech bubbles](#speech-bubbles) · [Off screen](#speakers-off-screen) · [Notification](#notification) · [Walls and vehicles](#walls-and-vehicles) · [Radio line](#radio-line) · [Zeus](#zeus) · [ACE name tags and DUI](#next-to-ace-name-tags-and-dui)
+**Contents:** [Default displays](#default-displays) · [Same scene in every style](#the-same-scene-in-every-style) · [Speech bubbles](#speech-bubbles) · [Off screen](#speakers-off-screen) · [Walls and vehicles](#walls-and-vehicles) · [Radio line](#radio-line) · [Zeus](#zeus) · [ACE name tags and DUI](#next-to-ace-name-tags-and-dui)
+
+## Default displays
+At the ACE name tags: the names say what they speak. All but "Silent" are talking, and "EN same" speaks the player's language. The two at the edges are civilians, for whom ACE shows no tag. The pictures are cut out of the screen.
+![Language as text next to the sound wave of the ACE name tags](default_nametags.png)
+
+With the small speech bubble (setting):
+![Language in a small speech bubble next to the sound wave](default_nametags_bubble.png)
+
+Hint at the bottom right for speakers who are not in sight. It shows the game's own name for the AI. Speaker behind a wall, with the faint text at the name tag:
+![Wall with a faint RU and the hint](default_wall.png)
+
+Speaker behind the player, a known and an unknown language:
+![Hint, known language](default_hint_known.png)
+![Hint, unknown language](default_hint_unknown.png)
+
+Radio transmission:
+![Hint, radio transmission](default_hint_radio.png)
 
 ## The same scene in every style
+All of these are off by default.
+
 Left to right: Russian whispered at 3 m, Russian at 6 m, Pashtu at 9 m, then Russian and Pashtu shouted and Russian at normal volume at 25 m, and Russian behind the wall at 13 m.
 
 ### Speech bubble
@@ -20,7 +39,7 @@ Left to right: Russian whispered at 3 m, Russian at 6 m, Pashtu at 9 m, then Rus
 ### Marker with arrow
 ![Marker with arrow](babel_compare_marker.png)
 
-### Subtitles with direction (default)
+### Subtitles with arrow
 At most four lines, so three of the seven speakers have none.
 ![Subtitles with direction](babel_compare_subtitles.png)
 
@@ -55,12 +74,6 @@ Marker: arrows at the edge of the screen
 
 Subtitles: arrows in the rough direction, up is ahead
 ![Subtitles, speakers off screen](babel_offscreen_subtitles.png)
-
-## Notification
-![Notification at the bottom right](babel_notification.png)
-
-Next to a subtitle, to compare the places on the screen. In the settings it is one or the other.
-![Notification and subtitle](babel_notification_subtitles.png)
 
 ## Walls and vehicles
 Two speakers at 12 m, the right one behind a wall (default opacity 35 %):
@@ -127,9 +140,6 @@ ACE shows the rank instead of the sound wave right after somebody stopped talkin
 ![Speech bubble above rank icons](names_rank_bubble.png)
 ![Plain text above rank icons](names_rank_text.png)
 ![Marker above rank icons](names_rank_marker.png)
-
-Two notifications. They show the game's own names for the AI, not the ones above the heads.
-![DUI, speech bubble, notifications](names_dui_notification.png)
 
 With a radio line on the left
 ![DUI, speech bubble, radio line](names_dui_radioline.png)
